@@ -1,6 +1,6 @@
 # Kxai bot mobile
 
-Expo / React Native app (Expo Router) for web, Android and iOS from one codebase. It opens the Kxai bot platform at https://doable-web.onrender.com (WebView on iOS and Android, iframe on web). No backend code lives here.
+Expo / React Native app (Expo Router) for web, Android and iOS from one codebase. It opens the Kxai bot platform at https://kxaibot.com (WebView on iOS and Android, iframe on web). No backend code lives here.
 
 ## Run
 
