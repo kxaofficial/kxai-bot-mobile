@@ -1,2 +1,2 @@
-export const SITE_URL = "https://doable-web.onrender.com";
-export const API_URL = "https://doable-api-txk1.onrender.com";
+export const SITE_URL = "https://kxaibot.com";
+export const API_URL = "https://api.kxaibot.com";
