@@ -1,1 +1,18 @@
-{"expo":{"name":"Kxai bot","slug":"kxai-bot-mobile","owner":"kxaofficial","version":"1.0.0","scheme":"kxai-bot","orientation":"portrait","userInterfaceStyle":"automatic","platforms":["ios","android","web"],"plugins":["expo-router"],"ios":{"supportsTablet":true,"bundleIdentifier":"com.kxai.bot"},"android":{"package":"com.kxai.bot"},"web":{"bundler":"metro","output":"static"},"extra":{"eas":{"projectId":"65a290b9-066e-4cb9-85fd-0deffb12b0e0"}}}}
+{
+  "expo": {
+    "name": "Kxai bot",
+    "slug": "kxai-bot-mobile",
+    "owner": "kxaofficial",
+    "version": "1.0.0",
+    "scheme": "kxai-bot",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0b0b12",
+    "platforms": ["ios", "android", "web"],
+    "plugins": ["expo-router"],
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.kxai.bot", "backgroundColor": "#0b0b12" },
+    "android": { "package": "com.kxai.bot", "backgroundColor": "#0b0b12" },
+    "web": { "bundler": "metro", "output": "static" },
+    "extra": { "eas": { "projectId": "65a290b9-066e-4cb9-85fd-0deffb12b0e0" } }
+  }
+}
